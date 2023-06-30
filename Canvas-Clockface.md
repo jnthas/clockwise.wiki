@@ -40,6 +40,7 @@ Show date and/or time in the clock
     "x": 34,                // Number. Horizontal position of the element. 0-64.
     "y": 45                 // Number. Vertical position of the element. 0-64.
 },
+```
 
 #### Line element
 Draws a line in the clock
