@@ -8,6 +8,8 @@ Clockface 0x07 adds two extra parameters to Clockwise's Settings page, the serve
 
 Once the parameters are filled in correctly, starting Clockwise with the "Canvas" clockface will download the JSON file and render it on the display automatically.
 
+I invite you to open a Pull Request to [Clock-Club](https://github.com/jnthas/clock-club) and share your clockface with other users!
+
 
 ## JSON Structure
 
@@ -24,8 +26,8 @@ Once the parameters are filled in correctly, starting Clockwise with the "Canvas
     "loop": []            // Obj.Array. The 'loop' array contain elements that will be rendered in every loop respecting the delay param
 }
 ```
-### Setup object
-The possible values in Setup object are:
+### Setup array
+All the elements of the Setup array are rendered once right after the initialization. The name `setup` was intentional to be compared with the setup method of the Arduino, it's the same idea. Inside this array, it's possible to add the following elements.
 
 #### Date/Time element
 Show date and/or time in the clock
@@ -111,8 +113,56 @@ Draws a fullfilled rect in the clock
 }
 ```
 
+### Sprites array
+The sprites array is a property to hold images that will be rendered often, like in GIF, it contains one or more frames that will be referenced by the `loop` property.
 
-Open a Pull Request to [Clock-Club](https://github.com/jnthas/clock-club) and make it available to other users!
+```Javascript
+
+"sprites": [  // This example contains 2 sprites, with index 0 and 1
+    
+    [   // This is a sequence of the first sprite, index = 0
+        {
+            "image": "iVBORw0..."  // String. It's a PNG in base64 format. More details below.
+        },
+        {
+            "image": "iVBORw0..."
+        }
+    ],
+    [   // This is a sequence of the second sprite, index = 1
+        {
+            "image": "iVBORw0..."
+        },
+        {
+            "image": "iVBORw0..."
+        },
+        {
+            "image": "iVBORw0..."
+        }
+    ]
+]
+``` 
+
+### Loop array
+It's the array of objects that describes the sprites. It's executed in a loop every time the value defined in `delay` expires in milliseconds.
+
+```Javascript
+"loop": [
+    {
+        "type": "sprite",   // String. The type of element, must be `sprite`
+        "movement": 0,      // Number. Not implemented yet.
+        "sprite": 0,        // Number. Index of the sprite array in `sprite` property
+        "x": 0,             // Number. Horizontal position of the element. 0-64.
+        "y": 5              // Number. Vertical position of the element. 0-64.
+    },
+    {
+        "type": "sprite",
+        "movement": 0,
+        "sprite": 1,
+        "x": 58,
+        "y": 3
+    },
+]
+```
 
 
 ## Next steps
