@@ -12,7 +12,7 @@ I invite you to open a Pull Request to [Clock-Club](https://github.com/jnthas/cl
 
 ## Limitations
 As you can imagine, all graphic elements such as images, including the JSON file, are stored in the ESP32's RAM memory. This means that the space is super limited to create a complex theme. It's up to you to better organize and optimize the resources described in the JSON file. Bare in mind that is always better creating a clockface from C++ code where you have more control of the resources, follow the instructions [here](https://github.com/jnthas/cw-cf-0x00). Even so, here are some good practices to create a theme using Canvas:
-- For simple designs, prefer to create using geometric shapes instead of images
+- For simple designs, prefer to use geometric shapes instead of images
 - Avoid using large images (like full size 64x64) or a high number of sprites
 - When exporting PNG, remove metadata which are optional like exif data, gamma, comments, thumbnail, creation time and so on.
 
