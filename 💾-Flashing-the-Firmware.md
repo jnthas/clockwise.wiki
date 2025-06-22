@@ -1,5 +1,3 @@
-# 💾 Flashing the Firmware
-
 Once your Clockwise hardware is assembled, it's time to upload the firmware and bring your clock to life!
 
 There are 3 supported methods for flashing Clockwise:  
