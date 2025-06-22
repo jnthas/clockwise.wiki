@@ -1,5 +1,3 @@
-# 🚀 Getting Started with Clockwise
-
 Welcome! If you're reading this, it probably means you're about to build your own Clockwise — thanks for being part of the community!
 
 This guide will show you everything you need to get started — from the hardware you'll need, to the first time powering on your smart clock.
