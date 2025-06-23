@@ -1,5 +1,3 @@
-# 🔩 Hardware Options
-
 Clockwise is flexible — you can build it using simple jumper wires, or with dedicated PCBs for an easier and more reliable setup.
 
 This page explains your hardware options and how to connect everything.
